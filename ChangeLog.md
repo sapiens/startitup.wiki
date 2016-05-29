@@ -1,5 +1,5 @@
 **ver. 2.0.0**
-* More flexible
+* Incompatible with the previous version
 * Project moved to github
 
 
